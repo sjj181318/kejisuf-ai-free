@@ -1,0 +1,40 @@
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#fff;background:radial-gradient(circle at 18% 0%,rgba(80,230,255,.18),transparent 32%),radial-gradient(circle at 85% 8%,rgba(130,98,255,.22),transparent 35%),#050711}
+button,input,textarea,select{font:inherit}
+.page{min-height:100vh;padding:36px 18px 60px}
+.shell{max-width:1180px;margin:0 auto}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 16px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);backdrop-filter:blur(18px)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-weight:900;color:#061019;background:linear-gradient(135deg,#5ae7ff,#8b5cf6)}
+.logo-text{font-weight:900;letter-spacing:-.04em;font-size:22px}
+.badge{padding:9px 14px;border-radius:999px;color:#6ff0ff;background:rgba(90,231,255,.09);border:1px solid rgba(90,231,255,.22);font-size:14px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;padding:90px 0 50px}
+.kicker{color:#5ae7ff;font-weight:700}
+h1{margin:18px 0 0;font-size:clamp(48px,7vw,86px);line-height:.95;letter-spacing:-.07em}
+.grad{background:linear-gradient(90deg,#5ae7ff,#8b5cf6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin-top:24px;max-width:560px;color:rgba(255,255,255,.66);font-size:18px;line-height:1.8}
+.panel{border-radius:34px;padding:26px;background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 90px rgba(0,0,0,.26)}
+.preview-card{border-radius:28px;padding:28px;min-height:360px;background:#070915;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}
+.preview-card:before{content:"";position:absolute;inset:-60px -60px auto auto;width:210px;height:210px;border-radius:999px;background:linear-gradient(135deg,#5ae7ff,#8b5cf6);filter:blur(10px);opacity:.8}
+.preview-title{position:relative;font-size:52px;font-weight:900;letter-spacing:-.06em}
+.preview-grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stat{border-radius:20px;background:rgba(255,255,255,.09);padding:16px;text-align:center}
+.stat strong{display:block;font-size:20px}.stat span{display:block;margin-top:4px;font-size:12px;color:rgba(255,255,255,.55)}
+.generator{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px;align-items:start;padding-top:34px}
+.form{position:sticky;top:24px}
+label{display:block;margin-bottom:9px;color:rgba(255,255,255,.68);font-size:14px}
+textarea,select{width:100%;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.08);color:#fff;outline:none;border-radius:18px;padding:14px}
+textarea{min-height:210px;line-height:1.7;resize:vertical}
+select{margin-top:14px}
+button.primary{width:100%;margin-top:16px;border:0;cursor:pointer;border-radius:999px;padding:15px 20px;font-weight:900;color:#061019;background:linear-gradient(135deg,#5ae7ff,#8b5cf6)}
+button.primary:disabled{opacity:.5;cursor:not-allowed}
+.note{margin-top:12px;color:rgba(255,255,255,.56);font-size:13px;line-height:1.6}
+.status{margin-top:14px;padding:13px 14px;border-radius:16px;background:rgba(255,255,255,.07);color:rgba(255,255,255,.76);font-size:14px;line-height:1.6}
+.result{min-height:560px;display:grid;place-items:center}
+.placeholder{text-align:center;color:rgba(255,255,255,.45);line-height:1.8}
+.result img{width:100%;border-radius:26px;display:block}
+.download{display:inline-flex;margin-top:16px;border-radius:999px;padding:13px 18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);text-decoration:none;font-weight:800;color:white}
+.examples{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.example{cursor:pointer;text-align:left;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);color:rgba(255,255,255,.75);border-radius:18px;padding:13px;line-height:1.5;font-size:13px}
+@media(max-width:860px){.hero,.generator{grid-template-columns:1fr}.form{position:static}.examples{grid-template-columns:1fr}}
